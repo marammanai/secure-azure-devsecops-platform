@@ -5,6 +5,10 @@
 *.tfstate
 *.tfstate.*
 
+*.tfvars
+*.tfstate
+*.tfstate.*
+
 # Crash log files
 crash.log
 crash.*.log
@@ -41,4 +45,12 @@ terraform.rc
 
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
-# planout
+# planout4# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+secrets/
